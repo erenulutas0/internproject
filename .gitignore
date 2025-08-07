@@ -1,0 +1,43 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Node / Vite
+**/node_modules/
+**/dist/
+**/.cache/
+**/.vite/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env files
+.env
+.env.*
+
+# .NET / C#
+**/bin/
+**/obj/
+*.user
+*.suo
+*.rsuser
+*.userprefs
+*.sln.docstates
+
+# SQLite / local databases
+**/*.db
+
+# Project-specific generated/downloaded data
+FuelAnalysisBackend/Data/Downloads/
+FuelAnalysisBackend/Data/ScrapedFiles/
+
+# Selenium / drivers (if any copied locally)
+**/selenium-manager/
+**/chromedriver.exe
+
+# Build outputs placed under publish (if used)
+**/publish/
